@@ -1,0 +1,15 @@
+#!/usr/bin/env ruby
+
+# Example executable file.
+# Must be added to the `executables` array in the `.gemspec` file.
+
+require "bundler/setup"
+require "clipbot"
+
+puts Clipbot.generate_clips.join(<<~BREAK)
+
+
+  ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️ - ✂️
+
+
+BREAK

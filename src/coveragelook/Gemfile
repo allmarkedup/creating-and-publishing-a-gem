@@ -1,0 +1,10 @@
+source "https://rubygems.org"
+
+# Rails-related gems
+gem "rails", "~> 8.0.4"
+gem "propshaft"
+gem "sqlite3", ">= 2.1"
+gem "puma", ">= 5.0"
+
+# Add the Clipbot gem
+gem "clipbot", path: "../clipbot"
