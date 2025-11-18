@@ -23,6 +23,18 @@ cd src/clipbot
 bin/generate
 ```
 
+### Get info about clipbot
+
+```sh
+cd src/clipbot
+
+# either:
+bundle info clipbot
+
+# or for globally installed gems:
+gem info clipbot  
+```
+
 ### Use Clipbot in a Rails app
 
 ```sh
